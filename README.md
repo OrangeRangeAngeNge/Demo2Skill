@@ -56,13 +56,9 @@ Two examples of the automatic Ego Real2Sim workflow. Play the videos directly be
 
 https://github.com/user-attachments/assets/354a80e4-d266-4b88-9c0a-70b22ef397d0
 
-[▶ Watch the comparison · 14 s](assets/ego_real2sim_center_flush.mp4)
-
 #### Curved extraction
 
 https://github.com/user-attachments/assets/925c8725-9037-400a-b507-74ae2e9d22f3
-
-[▶ Watch the comparison · 12 s](assets/ego_real2sim_curved_extract.mp4)
 
 ### GPT-agent policy in simulation
 
@@ -72,13 +68,9 @@ A Jenga manipulation policy executed in simulation, shown from close-up and egoc
 
 https://github.com/user-attachments/assets/670555a1-c589-4081-b098-56b173cdae08
 
-[▶ Watch the close-up · 20 s](assets/gpt_policy_closeup.mp4)
-
 #### Egocentric view
 
 https://github.com/user-attachments/assets/d4febb50-7aea-44ab-9b82-17699f90d341
-
-[▶ Watch the egocentric rollout · 20 s](assets/gpt_policy_ego.mp4)
 
 All four videos are collected in [`assets/`](assets/). Their original run paths are recorded in [`assets/manifest.json`](assets/manifest.json).
 
