@@ -1,0 +1,28 @@
+{
+  "provider": "codex",
+  "codex": {
+    "binary": [
+      "codex"
+    ],
+    "model": "gpt-5",
+    "reasoning_effort": "high",
+    "service_tier": "default",
+    "timeout_seconds": 86400,
+    "home": "./run_codex_home",
+    "sandbox": "danger-full-access"
+  },
+  "reconstruction": {
+    "model": "gpt-5",
+    "reasoning_effort": "high",
+    "service_tier": "default",
+    "rounds": 1,
+    "grounding": "vggt",
+    "frames": 48,
+    "timeout_seconds": 14400,
+    "skill_library": "./reconstruction_pipeline/skills"
+  },
+  "hand_scale": {
+    "enabled": true,
+    "reference": "./third_party/human_hand_reference.json"
+  }
+}
