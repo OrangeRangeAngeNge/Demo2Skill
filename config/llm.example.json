@@ -4,7 +4,7 @@
     "binary": [
       "codex"
     ],
-    "model": "gpt-5",
+    "model": "gpt-6.2-sol",
     "reasoning_effort": "high",
     "service_tier": "default",
     "timeout_seconds": 86400,
@@ -12,7 +12,7 @@
     "sandbox": "danger-full-access"
   },
   "reconstruction": {
-    "model": "gpt-5",
+    "model": "gpt-6.2-sol",
     "reasoning_effort": "high",
     "service_tier": "default",
     "rounds": 1,
@@ -23,6 +23,6 @@
   },
   "hand_scale": {
     "enabled": true,
-    "reference": "./third_party/human_hand_reference.json"
+    "reference": "./assets/human_hand_reference.json"
   }
 }

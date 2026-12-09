@@ -69,12 +69,12 @@ pip install -e .
 ```
 
 External runtime dependencies (configure via environment variables or `config/llm.example.json`):
-- **MuJoCo** (`>= 3.2`; optional separate MuJoCo 4 interpreter via `DEMO2SKILL_MUJOCO4_PYTHON`)
-- **Blender** (`>= 4.x / 5.x`, via `DEMO2SKILL_BLENDER_BIN` or `blender` on `PATH`)
-- **VGGT** (point-cloud & camera grounding, via `DEMO2SKILL_VGGT_ROOT`, `DEMO2SKILL_VGGT_CHECKPOINT`, `DEMO2SKILL_VGGT_PYTHON`)
-- **HaWoR & MANO** (3D hand tracking & MANO metric scale grounding, via `HAWOR_NATIVE_ROOT`, `HAWOR_NATIVE_PYTHON`, `DEMO2SKILL_MANO_DIR`)
-- **Sharpa Wave Robot Hand Assets** (placed under `third_party/sharpa_wave` or pointed to by `DEMO2SKILL_ASSETS_DIR`)
-- **Codex CLI** (`codex` on `PATH` or configured in `llm.json`)
+- **MuJoCo**: `3.13.0` (`>= 3.2`) for main execution, plus optional separate **MuJoCo 4** (`4.0.1`, via `DEMO2SKILL_MUJOCO4_PYTHON`) for reconstruction mechanism verification
+- **Blender**: `5.1.2` (`>= 4.x / 5.x`, via `DEMO2SKILL_BLENDER_BIN` or `blender` on `PATH`)
+- **VGGT**: point-cloud & camera grounding (via `DEMO2SKILL_VGGT_ROOT`, `DEMO2SKILL_VGGT_CHECKPOINT`, `DEMO2SKILL_VGGT_PYTHON`)
+- **HaWoR & MANO**: 3D hand tracking & MANO metric scale grounding (via `HAWOR_NATIVE_ROOT`, `HAWOR_NATIVE_PYTHON`, `DEMO2SKILL_MANO_DIR`); default MANO size prior is bundled at `assets/human_hand_reference.json`
+- **Sharpa Wave Robot Hand Assets**: official Apache-2.0 [Sharpa Wave MJCF](https://github.com/google-deepmind/mujoco_menagerie/tree/main/sharpa_wave) placed under `third_party/sharpa_wave` (or pointed to by `DEMO2SKILL_ASSETS_DIR`). `--hand-collision mesh` automatically runs CoACD convex decomposition directly on these official Sharpa Wave STL meshes (requires `coacd`)
+- **Codex CLI**: `0.170.0` (`codex` on `PATH` or configured in `llm.json`). Published results used `gpt-6.2-sol` with `reasoning_effort: "high"` for both reconstruction (`rounds: 1`, `timeout_seconds: 14400`) and execution (`--max-trials 12`)
 
 ### 2. Configure Runtime
 
@@ -119,7 +119,7 @@ Both `reconstruction_pipeline/skills/` and `skills/` start empty in this release
 
 - `src/ego2skill/`: Core Python package (`pipeline.py`, `reconstruction/`, `orchestration/`, `execution/`, `skills/`, `common/`, `tools/`).
 - `reconstruction_pipeline/`: Freeform VGGT + Blender + MuJoCo 4 Real2Sim runner, prompts, grounding tools, and empty skill library.
-- `assets/demos/`: Compressed human demonstration videos, Blender simulation renders, and GIF previews.
+- `assets/`: Demo videos/GIFs (`assets/demos/`) and the default MANO hand scale reference (`assets/human_hand_reference.json`).
 - `config/`: Example configuration template (`llm.example.json`).
 - `scripts/`: Environment setup (`env.sh`), standalone reconstruction entry (`reconstruct.py`), and MuJoCo 4 helper (`run_mujoco4.sh`).
 - `skills/`: Empty manipulation skill library scaffold (populated locally as you run tasks).

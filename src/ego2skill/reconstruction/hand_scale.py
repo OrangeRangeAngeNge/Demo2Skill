@@ -182,7 +182,8 @@ def run(root, video, *, reuse_assets=False):
         dump(output/'result.json',result);return result
     if reuse_assets or not opts.get('enabled',True):
         return finish('skipped','Reused compiled assets or calibration disabled')
-    reference=Path(opts.get('reference') or Path(os.environ.get('DEMO2SKILL_ASSETS_DIR','.'))/'assets/human_hand_reference.json').resolve()
+    default_ref = Path(os.environ.get('DEMO2SKILL_ASSETS_DIR', Path(__file__).resolve().parents[3])) / 'assets/human_hand_reference.json'
+    reference = Path(opts.get('reference') or default_ref).resolve()
     if not reference.is_file():return finish('unverified','Missing fixed MANO size prior')
     rows=camera_track(root,info)
     if [r['frame_id'] for r in rows]!=list(range(info['frames'])):

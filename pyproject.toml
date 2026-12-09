@@ -15,6 +15,7 @@ dependencies = [
     "opencv-python",
     "Pillow",
     "trimesh",
+    "coacd",
     "imageio",
     "imageio-ffmpeg",
 ]

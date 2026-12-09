@@ -1,0 +1,17 @@
+{
+  "betas": [
+    2.2684504985809326,
+    -1.4973793029785156,
+    -1.675365924835205,
+    -0.5726706981658936,
+    0.7487992644309998,
+    -0.13547754287719727,
+    -0.207027405500412,
+    1.4101135730743408,
+    0.17359952628612518,
+    -0.1827167570590973
+  ],
+  "scale": 1.0672880411148071,
+  "units": "meters",
+  "uncertainty": "Approximate adult human hand size prior calibrated from a metric ruler photo fit; replace with your own demonstrator calibration if known."
+}
