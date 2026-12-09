@@ -74,7 +74,7 @@ External runtime dependencies (configure via environment variables or `config/ll
 - **VGGT**: point-cloud & camera grounding (via `DEMO2SKILL_VGGT_ROOT`, `DEMO2SKILL_VGGT_CHECKPOINT`, `DEMO2SKILL_VGGT_PYTHON`)
 - **HaWoR & MANO**: 3D hand tracking & MANO metric scale grounding (via `HAWOR_NATIVE_ROOT`, `HAWOR_NATIVE_PYTHON`, `DEMO2SKILL_MANO_DIR`); default MANO size prior is bundled at `assets/human_hand_reference.json`
 - **Sharpa Wave Robot Hand Assets**: official Apache-2.0 [Sharpa Wave MJCF](https://github.com/google-deepmind/mujoco_menagerie/tree/main/sharpa_wave) placed under `third_party/sharpa_wave` (or pointed to by `DEMO2SKILL_ASSETS_DIR`). `--hand-collision mesh` automatically runs CoACD convex decomposition directly on these official Sharpa Wave STL meshes (requires `coacd`)
-- **Codex CLI**: `0.170.0` (`codex` on `PATH` or configured in `llm.json`). Published results used `gpt-6.2-sol` with `reasoning_effort: "high"` for both reconstruction (`rounds: 1`, `timeout_seconds: 14400`) and execution (`--max-trials 12`)
+- **Codex CLI**: `0.170.0` (`codex` on `PATH` or configured in `llm.json`). Published results used `gpt-6.2-sol` with `reasoning_effort: "high"` for both reconstruction (`rounds: 1`, `timeout_seconds: 14400`) and execution (default `--max-trials 0`: unlimited physics rollouts, 6 outer review rounds per episode)
 
 ### 2. Configure Runtime
 
