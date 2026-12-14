@@ -36,7 +36,7 @@ End-to-end results from a single monocular human video: articulated Real2Sim rec
 
 ## Runtime Breakdown
 
-Measured wall-clock times on a single RTX 4090 D GPU:
+Measured wall-clock times on a single GPU:
 
 | Task | VGGT Grounding | Real2Sim Reconstruction | Hand Scale & Scene Assembly | **Reconstruction Subtotal** | Execution & Trajectory Export | **Total** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
